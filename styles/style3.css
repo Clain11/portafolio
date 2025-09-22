@@ -1,0 +1,14 @@
+body{
+    background-color: #95C0E6;
+    color: #959EA6;
+    height: 100vh;
+    box-sizing: border-box;
+}
+
+.texto-destacado{
+    color: #3C301D;
+}
+
+.titulo-blog{
+    color: #938979;
+}
